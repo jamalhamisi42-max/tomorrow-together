@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/[[...route]].mjs": {
+      "maxDuration": 30
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tomorrow-together",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small neighborhood connection app with private matching",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
